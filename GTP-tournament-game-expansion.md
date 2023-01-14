@@ -93,6 +93,8 @@ In this case, a comment in a specific format starting with `**` is interpreted a
 ## TODO
 
 - Investigate compatibility with CGOS implementation.
-  - [CGOS](https://github.com/zakki/cgos/tree/genmove_analyze)
+  - [CGOS](https://github.com/zakki/cgos/tree/genmove_analyze) server
+    - Minimal Python server implementation completed.
+    - No Tcl/Tk viewer yet.
   - Async realtime notification seems to require many design changes.
 - Investigate compatibility with NNGS implementation
