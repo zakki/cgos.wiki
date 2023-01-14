@@ -32,6 +32,7 @@ The actual response format has been changed from the pull request documentation 
 - lcb: [0, 10000]
 - pv: Arary of coordinates (GTP format)
 
+Leela Zero output no info tag without interval.
 
 #### Example
 ```
@@ -48,6 +49,8 @@ KataGo implements `kata-genmove_analyze` and `kata-analyze` as GTP extensions.
 
 The basic behavior follows `lz-genmove_analyze` and `lz-analyze`.
 KataGo-specific information such as score and ground information, which Leela Zero did not support, are added.
+Win rate is float value.
+KataGo output analyze info even if no interval specified.
 
 - winrate: [0.0, 1.0]
 - prior: prior policy [0.0, 1.0]
@@ -105,7 +108,7 @@ In this case, a comment in a specific format starting with `**` is interpreted a
   1. move, pv, winrate
   2. score, ownership, lcb, ucb, visits
   3. ...
-- Generalize so that different attributes can be sent?
+- Generalize so that arbitrary attributes can be sent?
   - Especially PV is currently space-delimited, so it is not possible to send arbitrary attributes with the `lz-genmove_analyze` specification.
 
 ## TODO
