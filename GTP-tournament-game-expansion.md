@@ -3,6 +3,7 @@
 ## Intent
 
 To see the readings and evaluations of both sides in Go AI tournaments and CGOS.
+![image](https://user-images.githubusercontent.com/162515/213919556-12102f4b-63b9-42e2-977c-a72f767e7895.png)
 
 ## Existing implementation
 
