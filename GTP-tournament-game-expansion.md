@@ -107,7 +107,7 @@ In this case, a comment in a specific format starting with `**` is interpreted a
 
 Return info as json in single line and `play <coordinate>`
 `ownership` is encoded to single character per point.
-`-1.0 = 'A' ... 1.0 = '/'`
+`-1.0 = 'A' ... 1.0 = '+'`
 
 ```python
 def encodeOwnership(ownership: List[float]) -> str:
@@ -116,7 +116,7 @@ def encodeOwnership(ownership: List[float]) -> str:
     def encode(r: float) -> str:
         i = max(0, min((r + 1) / 2, 1))
         # i = r
-        return CHARS[round(i * 63)]
+        return CHARS[round(i * 62)]
 
     return "".join([encode(f) for f in ownership])
 ```
