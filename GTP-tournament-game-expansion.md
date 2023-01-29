@@ -105,8 +105,8 @@ In this case, a comment in a specific format starting with `**` is interpreted a
 
 - `cgos-genmove_analyze <color>`
 
-Return info as json in single line and `play <coordinate>`
-`ownership` is encoded to single character per point.
+  - Return analysis in **a single line json format** and `play <coordinate>`.
+  - `ownership` is encoded to single character per point.
 `-1.0 = 'A' ... 1.0 = '+'`
 
 ```python
@@ -121,7 +121,7 @@ def encodeOwnership(ownership: List[float]) -> str:
     return "".join([encode(f) for f in ownership])
 ```
 
-- JSON example
+- JSON example (Response doesn't actually include line breaks)
 
 ```json
 {
