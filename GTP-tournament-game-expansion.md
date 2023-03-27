@@ -18,11 +18,11 @@ To see the readings and evaluations of both sides in Go AI tournaments and CGOS.
 
   - Return analysis in **a single line json format** and `play <coordinate>`.
   - `ownership` is encoded to single character per point.
-`-1.0 = 'A' ... 1.0 = '+'`
+`-1.0 = 'A' ... 0.0 = 'f' ... 1.0 = '+'`
 
 ```python
 def encodeOwnership(ownership: List[float]) -> str:
-    CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+    CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+"
 
     def encode(r: float) -> str:
         i = max(0, min((r + 1) / 2, 1))
@@ -45,7 +45,7 @@ def encodeOwnership(ownership: List[float]) -> str:
       "winrate": 0.1355,
       "score": -11.2142,
       "prior": 0.831028,
-      "pv": "O15 P17 O18 N17 O8 P6 N7 Q7 O6 P5",
+      "pv": "P17 O18 N17 O8 P6 N7 Q7 O6 P5",
       "visits": 189
     },
     {
@@ -53,7 +53,7 @@ def encodeOwnership(ownership: List[float]) -> str:
       "winrate": 0.111084,
       "score": -12.2514,
       "prior": 0.123766,
-      "pv": "M16 N17 O15 L16 O18",
+      "pv": "N17 O15 L16 O18",
       "visits": 69
     }
   ],
