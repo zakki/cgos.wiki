@@ -70,6 +70,15 @@ cgos-genmove_analyze w
 {"moves": [{"move": "O15", "winrate": 0.1355, "score": -11.2142, "prior": 0.831028, "pv": "P17 O18 N17 O8 P6 N7 Q7 O6 P5", "visits": 189}, {"move": "M16", "winrate": 0.111084, "score": -12.2514, "prior": 0.123766, "pv": "N17 O15 L16 O18"}, {"move": "E14", "winrate": 0.0925099, "score": -11.2273, "prior": 0.0296406, "pv": "D14 O15", "visits": 69}\], "ownership": "y35678961tmifdgkpwxr6575+9+zrkgglgkk1xsB78ge+8xndbPkNeb1yNBBBBBC++pfULKV99rxEBGLSXXU+paO++8+rusDDFGljrU+iNn+88+5kmDDDED99ppVep99++99gDDDFEB908fIk9+E++SdDDDDEB972ocGF+E9HSWCCBCABB9988rHEE9HHYCCCCCDBB9rvcDRMHI5sCCCDDFHIIwhdTkiI756CCCDEGKQdecYVKxl775DBCDFIMQVYXTEZQ3243CCCDEJPRDTPMHCWoy4d+AAAAAQffjBBBB222CX+++++RDgh++U++BCCCE+9++97++5898+87CDDD+9998888778889kQDCC", "comment": "\\u3053\\u306e\\u7881\\u3092\\u6295\\u4e86\\u3059\\u308b\\u306e\\u3082\\u7acb\\u3066\\u76f4\\u3059\\u306e\\u3082\\u3053\\u3053\\u306b\\u3044\\u308b\\u30aa\\u30ec\\u3057\\u304b\\u3044\\u306a\\u3044\\uff01"}
 play O15
 ```
+- Item
+  - winrate  : Win-rate from the engine's point of view. +1 is win, 0 is loss.
+  - score    : Sum of territory points including komi from the engine's point of view. If black is +11 on the board with 7.5 komi, +3.5 for black program, -3.5 for white program.
+  - pv       : Best line. Excluding the first move. If "O15 P17 O18" is principal variation, then "P17 O18".
+  - ownership: Territory. Represented by a string of 361 characters (consist of 63 different characters). If a point  is 100% your territory, it is +1. If 100% opponent, it is -1. Sample code converts this a character.
+  - visits   : Number of times that a move has been explored.
+  - prior    : A move probability if using Policy Network.
+  - comment  : UTF-8 comment. It will be displayed in the comments section of WGo.
+
 
 ## Considerations.
 - Support `lz-genmove_analyze` interval and `lz-analyze` for real-time read notifications?
