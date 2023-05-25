@@ -74,7 +74,7 @@ play O15
   - winrate  : Win-rate from the engine's point of view. +1 is win, 0 is loss.
   - score    : Sum of territory points including komi from the engine's point of view. If black is +11 on the board with 7.5 komi, +3.5 for black program, -3.5 for white program.
   - pv       : Best line. Excluding the first move. If "O15 P17 O18" is principal variation, then "P17 O18".
-  - ownership: Territory. Represented by a string of 361 characters (consist of 63 different characters). If a point  is 100% your territory, it is +1. If 100% opponent, it is -1. Sample code converts this a character.
+  - ownership: Territory. Represented by a string of 361(19x19) characters (consist of 63 different characters). If a point  is 100% your territory, it is +1. If 100% opponent, it is -1. Sample code converts this a character. From top-left(A19) to top-right(T19), and last is bottom-right(T1).
   - visits   : Number of times that a move has been explored.
   - prior    : A move probability if using Policy Network.
   - comment  : UTF-8 comment. It will be displayed in the comments section of WGo.
